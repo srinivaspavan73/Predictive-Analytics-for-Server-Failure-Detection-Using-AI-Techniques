@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #0b0f19;
+  --color-cardBg: #111827;
+  --color-cardBgLight: #1f2937;
+  --color-accentCyan: #06b6d4;
+  --color-accentBlue: #3b82f6;
+  --color-accentGreen: #10b981;
+  --color-accentYellow: #f59e0b;
+  --color-accentRed: #ef4444;
+  
+  --font-sans: 'Inter', sans-serif;
+}
+
+@utility glass-panel {
+  background: rgba(17, 24, 39, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@utility glass-panel-light {
+  background: rgba(31, 41, 55, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+@utility glow-green {
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+}
+
+@utility glow-yellow {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+}
+
+@utility glow-red {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.4);
+}
+
+@utility glow-cyan {
+  box-shadow: 0 0 12px rgba(6, 182, 212, 0.4);
+}
+
+body {
+  background-color: var(--color-darkBg);
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-darkBg);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #1f2937;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #374151;
+}
+
+/* Keyframes for toast notification entry */
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Spinner Rotate speed */
+.animate-spin-slow {
+  animation: spin 3s linear infinite;
+}

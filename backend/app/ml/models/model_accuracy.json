@@ -1,0 +1,34 @@
+{
+    "state_model": {
+        "accuracy": 0.9995833333333334,
+        "precision": 0.9965635738831615,
+        "recall": 0.9998492386552088,
+        "f1_score": 0.9981974865602582,
+        "class_metrics": {
+            "0": {
+                "precision": 1.0,
+                "recall": 0.9995477159656264,
+                "f1-score": 0.9997738068310337,
+                "support": 2211.0
+            },
+            "1": {
+                "precision": 0.9896907216494846,
+                "recall": 1.0,
+                "f1-score": 0.9948186528497409,
+                "support": 96.0
+            },
+            "2": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 93.0
+            }
+        }
+    },
+    "type_model": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+    }
+}
